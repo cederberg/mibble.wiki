@@ -1,1 +1,1 @@
-Welcome to the mibble wiki!
+Welcome to the Mibble wiki!
