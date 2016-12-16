@@ -1,4 +1,4 @@
-# Frequently Asked Questions - GPL Licensing
+# Questions & Answers - GPL Licensing
 
 - [Q1: Is Mibble "free" software?](#q1-is-mibble-free-software)
 - [Q2: What does this GNU GPL mean?](#q2-what-does-this-gnu-gpl-mean)
